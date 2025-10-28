@@ -1,0 +1,113 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "products": "Products",
+    "gallery": "Gallery",
+    "contact": "Contact"
+  },
+  "home": {
+    "hero": {
+      "title": "NAM Meat Shop",
+      "subtitle": "Premium Quality Meats in Dubai",
+      "tagline": "Your trusted source for the finest cuts of meat",
+      "shopNow": "Shop Now",
+      "contactUs": "Contact Us"
+    },
+    "features": {
+      "quality": {
+        "title": "Premium Quality",
+        "description": "We source only the finest cuts of meat from trusted suppliers"
+      },
+      "fresh": {
+        "title": "Always Fresh",
+        "description": "Daily fresh deliveries ensuring the highest quality for our customers"
+      },
+      "halal": {
+        "title": "100% Halal",
+        "description": "All our products are certified halal and meet the highest standards"
+      }
+    },
+    "cta": {
+      "title": "Visit Us Today",
+      "description": "Experience the difference of premium quality meat at NAM Meat Shop",
+      "button": "Get Directions"
+    }
+  },
+  "about": {
+    "title": "About NAM Meat Shop",
+    "story": {
+      "title": "Our Story",
+      "content": "NAM Meat Shop has been serving Dubai with premium quality meats for years. We pride ourselves on providing our customers with the finest cuts, freshest products, and exceptional service. Our commitment to quality and customer satisfaction has made us a trusted name in the community."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "content": "To provide our customers with the highest quality halal meat products while maintaining exceptional standards of freshness, cleanliness, and service. We believe in building lasting relationships with our customers through trust and quality."
+    },
+    "commitment": {
+      "title": "Quality Commitment",
+      "content": "Every product at NAM Meat Shop undergoes strict quality checks. We work directly with certified suppliers and ensure that all our meat is handled with the utmost care from farm to shop. Your satisfaction and health are our top priorities."
+    }
+  },
+  "products": {
+    "title": "Our Products",
+    "subtitle": "Explore our wide selection of premium quality meats",
+    "items": {
+      "beef": {
+        "name": "Premium Beef",
+        "description": "Tender and flavorful cuts of premium beef"
+      },
+      "lamb": {
+        "name": "Fresh Lamb",
+        "description": "High-quality lamb, perfect for traditional dishes"
+      },
+      "chicken": {
+        "name": "Organic Chicken",
+        "description": "Farm-fresh organic chicken, hormone-free"
+      },
+      "veal": {
+        "name": "Tender Veal",
+        "description": "Delicate veal cuts for gourmet cooking"
+      },
+      "mutton": {
+        "name": "Choice Mutton",
+        "description": "Rich and flavorful mutton selections"
+      },
+      "minced": {
+        "name": "Minced Meat",
+        "description": "Freshly ground meat for various recipes"
+      }
+    },
+    "priceLabel": "AED"
+  },
+  "gallery": {
+    "title": "Gallery",
+    "subtitle": "Take a look at our premium products and shop"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We'd love to hear from you",
+    "form": {
+      "name": "Your Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "message": "Message",
+      "submit": "Send Message",
+      "success": "Message sent successfully!",
+      "error": "Please fill in all fields"
+    },
+    "info": {
+      "title": "Get In Touch",
+      "address": "Dubai, UAE",
+      "phone": "+971 XX XXX XXXX",
+      "email": "info@nammeatshop.ae",
+      "hours": "Open Daily: 8:00 AM - 10:00 PM"
+    }
+  },
+  "footer": {
+    "tagline": "Premium Quality Meats in Dubai",
+    "quickLinks": "Quick Links",
+    "followUs": "Follow Us",
+    "copyright": "© 2025 NAM Meat Shop. All rights reserved."
+  }
+}
